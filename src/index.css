@@ -1,0 +1,34 @@
+@import "tailwindcss";
+:root {
+    line-height: 1.5;
+    font-weight: 400;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    background: linear-gradient( 180deg, #eceff8 0%, #f6f8ff 40%, #e4e7f5 75%, #adbfff 110%);
+    overflow: hidden;
+}
+
+h1 {
+    font-family: 'Montserrat Alternates', sans-serif;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+}
+
+:root::before {
+    inset: -25%;
+    background: radial-gradient(circle at 30% 30%, rgba(0, 0, 0, 0.09) 0%, transparent 55%), radial-gradient(circle at 70% 60%, rgba(0, 0, 0, 0.07) 0%, transparent 60%), radial-gradient(circle at 40% 80%, rgba(0, 0, 0, 0.06) 0%, transparent 65%);
+    filter: blur(90px);
+    opacity: 0.45;
+}
+
+:root::after {
+    inset: -20%;
+    background: radial-gradient(circle at 20% 70%, rgba(255, 255, 255, 0.6) 0%, transparent 60%), radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.45) 0%, transparent 65%);
+    filter: blur(120px);
+    opacity: 0.5;
+}
